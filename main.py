@@ -1,3 +1,5 @@
+"""Your Session Has Expired entry: one line, written to /output/entry.txt."""
+
 import os
 import sys
 
